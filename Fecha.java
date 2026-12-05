@@ -1,5 +1,8 @@
 package libro.cap02;
 
+import java.util.Calendar;
+import java.util.GregorianCalendar;
+
 public class Fecha {
 	private int dia;
 	private int mes;
@@ -28,11 +31,16 @@ public class Fecha {
 	}
 	
 	public void addDias(int n) {
-		int dias = toDias();
+		GregorianCalendar gc = new GregorianCalendar();
+		gc.set(Calendar.YEAR, anio);
+		gc.set(Calendar.MONTH, mes - 1);
+		gc.set(Calendar.DAY_OF_MONTH, dia);
 		
-		dias = dias + n;
+		gc.add(Calendar.DAY_OF_MONTH, n);
 		
-		toFecha(dias);
+		anio = gc.get(Calendar.YEAR);
+		mes = gc.get(Calendar.MONTH);
+		dia = gc.get(Calendar.DAY_OF_MONTH);
 	}
 	
 	private int toDias() {
