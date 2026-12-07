@@ -2,6 +2,8 @@ package libro.cap02;
 
 import java.util.Scanner;
 
+import libro.cap02.util.Fecha;
+
 public class TestFecha {
 
 	public static void main(String[] args) {

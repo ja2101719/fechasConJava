@@ -1,4 +1,4 @@
-package libro.cap02;
+package libro.cap02.util;
 
 import java.util.Calendar;
 import java.util.GregorianCalendar;
@@ -8,6 +8,7 @@ public class Fecha {
 	private int mes;
 	private int anio;
 	
+	// constructores
 	public Fecha() {}
 	
 	public Fecha(int d, int m, int a) {
@@ -16,6 +17,7 @@ public class Fecha {
 		anio = a;
 	}
 	
+	// métodos
 	public Fecha(String s) {
 		int pos1 = s.indexOf('/');
 		int pos2 = s.lastIndexOf('/');
@@ -43,7 +45,7 @@ public class Fecha {
 		dia = gc.get(Calendar.DAY_OF_MONTH);
 	}
 	
-	private int toDias() {
+	/*private int toDias() {
 		return anio * 360 + (mes - 1) * 30 + dia;
 	}
 	
@@ -52,7 +54,7 @@ public class Fecha {
 		int resto = dias%360;
 		mes = (resto/30) + 1;
 		dia = resto%30;
-	}
+	}*/
 	
 	// getters y setters
 	public int getDia() {
