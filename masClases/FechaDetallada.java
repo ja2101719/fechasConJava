@@ -19,24 +19,27 @@ public class FechaDetallada extends Fecha {
 	};
 	
 	// constructores
-	public FechaDetallada() {}
+	public FechaDetallada() {
+		//super();
+		this(1, 1, 1970);
+	}
 	
-	public FechaDetallada(int d, int m, int a) {
-		setDia(d);
-		setMes(m);
-		setAnio(a);
+	public FechaDetallada(int dia, int mes, int anio) {
+		super(dia, mes, anio);
 	}
 	
 	//public FechaDetallada(String f) {}
 	
-	public FechaDetallada(String f) {
-		super(f);
+	public FechaDetallada(String s) {
+		super(s);
 	}	
 	
 	// métodos
+	@Override
 	public String toString() {
-		int m = getMes() - 1;
-		return getDia() + " de " + meses[m] + " de " + getAnio();
+		//int m = getMes() - 1;
+		//return getDia() + " de " + meses[m] + " de " + getAnio();
+		return super.toString() + ", agregamos esto!!!";
 	}
 
 }
