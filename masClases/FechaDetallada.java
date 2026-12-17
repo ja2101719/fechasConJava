@@ -37,9 +37,9 @@ public class FechaDetallada extends Fecha {
 	// métodos
 	@Override
 	public String toString() {
-		//int m = getMes() - 1;
-		//return getDia() + " de " + meses[m] + " de " + getAnio();
-		return super.toString() + ", agregamos esto!!!";
+		int m = getMes() - 1;
+		return getDia() + " de " + meses[m] + " de " + getAnio();
+		//return super.toString() + ", agregamos esto!!!";
 	}
 
 }
