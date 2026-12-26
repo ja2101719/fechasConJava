@@ -13,26 +13,28 @@ public class TestCriterio {
 		Util.ordenar(arr, new CriterioAlumnoNombre());
 		Util.imprimir(arr);
 		
+		System.out.println("");
+		
 		
 		Util.ordenar(arr, new CriterioAlumnoNotaProm());
 		Util.imprimir(arr);
 		
-		System.out.println("");
-		System.out.println("con expresiones lambda");
+		//System.out.println("");
+		//System.out.println("con expresiones lambda");
 		
 		// determinamos un orden alfabético ascendente
-		Criterio<Alumno> c1 = (a, b) -> a.getNombre().compareTo(b.getNombre());
-		Util.ordenar(arr, c1);
-		Util.imprimir(arr);
+		//Criterio<Alumno> c1 = (a, b) -> a.getNombre().compareTo(b.getNombre());
+		//Util.ordenar(arr, c1);
+		//Util.imprimir(arr);
 		
 		System.out.println("");
 		// determinamos un orden ascendente por nota promedio
-		Criterio<Alumno> c2 = (a, b) -> {
-			double diff = a.getNotaPromedio() - b.getNotaPromedio();
-			return diff > 0 ? 1 : diff < 0 ? -1 : 0;
-		};
-		Util.ordenar(arr, c2);
-		Util.imprimir(arr);
+		//Criterio<Alumno> c2 = (a, b) -> {
+		//	double diff = a.getNotaPromedio() - b.getNotaPromedio();
+		//	return diff > 0 ? 1 : diff < 0 ? -1 : 0;
+		//};
+		//Util.ordenar(arr, c2);
+		//Util.imprimir(arr);
 
 	}
 
